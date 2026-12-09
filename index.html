@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[포트폴리오 데모] 비앤씨마켓 파로(FARRO) 상세 기획전 (Swiper.js 무한 슬라이더)</title>
+    <!-- Swiper 라이브러리 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            font-family: -apple-system, BlinkMacSystemFont, "Malgun Gothic", sans-serif;
+        }
+
+        /* 포트폴리오 상단 안내 바 */
+        .portfolio-demo-bar {
+            background-color: #222;
+            color: #fff;
+            padding: 12px 16px;
+            text-align: center;
+            font-size: 13px;
+            line-height: 1.5;
+            position: sticky;
+            top: 0;
+            z-index: 999;
+        }
+        .portfolio-demo-bar span {
+            color: #ffd43b;
+            font-weight: bold;
+        }
+
+        /* 기획전 전체 컨테이너 */
+        .event-plan-wrapper {
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            background: #fff;
+        }
+
+        .event-plan-wrapper img {
+            width: 100%;
+            display: block;
+            border: 0;
+        }
+
+        /* 슬라이드 영역 스타일 */
+        .event-slider {
+            width: 100%;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* 클릭 가능한 이미지 링크 스타일 */
+        .event-plan-wrapper a {
+            display: block;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+<!-- 포트폴리오 상단 안내 바 -->
+<div class="portfolio-demo-bar">
+    <strong>[Portfolio Demo]</strong> 파로(FARRO) 상세 기획전 (Swiper.js 무한 루프 슬라이더 &amp; 전환 속도 최적화)<br>
+    <span>* 1.5초 간격 자동 롤링 및 터치·드래그 스와이프 인터랙션과 상품 카테고리 연결 배너를 확인할 수 있습니다.</span>
+</div>
+
+<div class="event-plan-wrapper">
+  
+  <!-- 1. 상단 단독 이미지 -->
+  <img src="./farro_1.png" alt="기획전 상단">
+
+  <!-- 2. 자동으로 흐르는 4개 이미지 슬라이더 -->
+  <div class="swiper event-slider">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <img src="./farro_2_1.png" alt="슬라이드 1">
+      </div>
+      <div class="swiper-slide">
+        <img src="./farro_2_2.png" alt="슬라이드 2">
+      </div>
+      <div class="swiper-slide">
+        <img src="./farro_2_3.png" alt="슬라이드 3">
+      </div>
+      <div class="swiper-slide">
+        <img src="./farro_2_4.png" alt="슬라이드 4">
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. 중간 이미지 2개 -->
+  <img src="./farro_3.png" alt="기획전 상세 3">
+  <img src="./farro_4.png" alt="기획전 상세 4">
+
+  <!-- 4. 링크가 연결된 5번째 이미지 -->
+  <a href="https://www.bncmarket.com/shop/shopbrand.html?xcode=118&type=N&mcode=001" target="_blank" rel="noopener noreferrer">
+    <img src="./farro_5.png" alt="관련 상품 보러가기">
+  </a>
+
+  <!-- 5. 하단 마지막 이미지 -->
+  <img src="./farro_6.png" alt="기획전 하단 6">
+
+</div>
+
+<!-- 슬라이더 작동 스크립트 -->
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    new Swiper('.event-slider', {
+      loop: true,
+      autoplay: {
+        delay: 1500,
+        disableOnInteraction: false,
+      },
+      speed: 400,
+    });
+  });
+</script>
+
+</body>
+</html>
